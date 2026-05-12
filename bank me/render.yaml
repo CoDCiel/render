@@ -1,0 +1,27 @@
+services:
+  - type: web
+    name: zalo-ai-chatbot
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: 24.14.1
+      - key: NODE_ENV
+        value: production
+      - key: ZALO_SEND_MODE
+        value: mock
+      - key: ZALO_SEND_MESSAGE_URL
+        value: https://openapi.zalo.me/v3.0/oa/message/cs
+      - key: AI_MODE
+        value: off
+      - key: OPENAI_MODEL
+        value: gpt-4.1-mini
+      - key: WEBHOOK_SECRET
+        sync: false
+      - key: ZALO_OA_ACCESS_TOKEN
+        sync: false
+      - key: OPENAI_API_KEY
+        sync: false

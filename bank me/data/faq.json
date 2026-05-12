@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pricing",
+    "keywords": ["gia", "giá", "bao nhiêu", "chi phí", "bảng giá"],
+    "answer": "Dạ, để báo giá chính xác em cần biết nhu cầu của anh/chị. Anh/chị cho em xin dịch vụ/sản phẩm đang quan tâm và khu vực sử dụng được không ạ?"
+  },
+  {
+    "id": "working_hours",
+    "keywords": ["giờ làm", "mấy giờ", "còn làm", "ngoài giờ"],
+    "answer": "Dạ, bên em tiếp nhận tin nhắn 24/7. Nhân viên tư vấn trực tiếp sẽ phản hồi trong giờ làm việc, còn chatbot sẽ hỗ trợ thu thông tin trước cho anh/chị."
+  },
+  {
+    "id": "contact",
+    "keywords": ["liên hệ", "hotline", "số điện thoại", "gọi"],
+    "answer": "Dạ, anh/chị để lại số điện thoại và nhu cầu cần tư vấn, nhân viên bên em sẽ liên hệ lại sớm nhất."
+  },
+  {
+    "id": "warranty",
+    "keywords": ["bảo hành", "đổi trả", "hoàn tiền"],
+    "answer": "Dạ, chính sách bảo hành/đổi trả sẽ phụ thuộc vào từng sản phẩm hoặc dịch vụ. Anh/chị cho em biết hạng mục đang quan tâm để em kiểm tra đúng thông tin."
+  }
+]
